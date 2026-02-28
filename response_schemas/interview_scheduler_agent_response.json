@@ -1,0 +1,46 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a20df5af40701c5b151fe0",
+  "description": "Automates interview scheduling by checking calendar availability, creating calendar events with meeting links, and sending confirmation/follow-up emails to candidates and interviewers",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "string",
+        "interview_date": "string",
+        "interview_time": "string",
+        "duration_minutes": "number",
+        "interviewers": [
+          "string"
+        ],
+        "calendar_event_created": "boolean",
+        "confirmation_email_sent": "boolean"
+      }
+    ],
+    "scheduling_summary": "string",
+    "conflicts_found": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "scheduled_interviews": [
+      {
+        "candidate_name": "sample string",
+        "interview_date": "sample string",
+        "interview_time": "sample string",
+        "duration_minutes": 0,
+        "interviewers": [
+          "sample string"
+        ],
+        "calendar_event_created": false,
+        "confirmation_email_sent": false
+      }
+    ],
+    "scheduling_summary": "sample string",
+    "conflicts_found": [
+      "sample string"
+    ]
+  }
+}

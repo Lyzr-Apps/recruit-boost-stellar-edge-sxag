@@ -1,0 +1,42 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "69a20dc5da0231e7be200e1e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "CandidateMatchingResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "ranked_candidates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "overall_score": { "type": "number" },
+                "skills_score": { "type": "number" },
+                "experience_score": { "type": "number" },
+                "education_score": { "type": "number" },
+                "cultural_fit_score": { "type": "number" },
+                "strengths": { "type": "array", "items": { "type": "string" } },
+                "gaps": { "type": "array", "items": { "type": "string" } },
+                "justification": { "type": "string" }
+              },
+              "required": ["name", "overall_score", "skills_score", "experience_score", "education_score", "cultural_fit_score", "strengths", "gaps", "justification"],
+              "additionalProperties": false
+            }
+          },
+          "top_recommendations": { "type": "string" },
+          "match_summary": { "type": "string" }
+        },
+        "required": ["ranked_candidates", "top_recommendations", "match_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

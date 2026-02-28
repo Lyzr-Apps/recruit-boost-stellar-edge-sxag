@@ -1,0 +1,52 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a20dc7a88179f302efa09c",
+  "description": "Manages salary and benefits package discussions by analyzing market benchmarks, candidate expectations, and internal budget constraints to recommend optimal compensation offers",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "base_salary": {
+      "minimum": "number",
+      "recommended": "number",
+      "maximum": "number"
+    },
+    "signing_bonus": "number",
+    "annual_bonus_percent": "number",
+    "total_compensation": "number",
+    "market_percentile": "number",
+    "benefits_highlights": [
+      "string"
+    ],
+    "negotiation_talking_points": [
+      "string"
+    ],
+    "negotiation_levers": [
+      "string"
+    ],
+    "market_comparison": "string",
+    "offer_summary": "string"
+  },
+  "example_response": {
+    "base_salary": {
+      "minimum": 0,
+      "recommended": 0,
+      "maximum": 0
+    },
+    "signing_bonus": 0,
+    "annual_bonus_percent": 0,
+    "total_compensation": 0,
+    "market_percentile": 0,
+    "benefits_highlights": [
+      "sample string"
+    ],
+    "negotiation_talking_points": [
+      "sample string"
+    ],
+    "negotiation_levers": [
+      "sample string"
+    ],
+    "market_comparison": "sample string",
+    "offer_summary": "sample string"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "agent_name": "Candidate Matching Agent",
+  "agent_id": "69a20dc5da0231e7be200e1e",
+  "description": "Semantically ranks and scores shortlisted candidates against the open role's job description, skills, experience requirements, and cultural fit criteria using AI-powered matching",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "ranked_candidates": [
+      {
+        "name": "string",
+        "overall_score": "number",
+        "skills_score": "number",
+        "experience_score": "number",
+        "education_score": "number",
+        "cultural_fit_score": "number",
+        "strengths": [
+          "string"
+        ],
+        "gaps": [
+          "string"
+        ],
+        "justification": "string"
+      }
+    ],
+    "top_recommendations": "string",
+    "match_summary": "string"
+  },
+  "example_response": {
+    "ranked_candidates": [
+      {
+        "name": "sample string",
+        "overall_score": 0,
+        "skills_score": 0,
+        "experience_score": 0,
+        "education_score": 0,
+        "cultural_fit_score": 0,
+        "strengths": [
+          "sample string"
+        ],
+        "gaps": [
+          "sample string"
+        ],
+        "justification": "sample string"
+      }
+    ],
+    "top_recommendations": "sample string",
+    "match_summary": "sample string"
+  }
+}

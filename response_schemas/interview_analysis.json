@@ -1,0 +1,40 @@
+{
+  "agent_name": "Interview Analysis Agent",
+  "agent_id": "69a20e0802d3f91219b9b3e9",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "InterviewAnalysisResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "competency_scores": {
+            "type": "object",
+            "properties": {
+              "technical": { "type": "number" },
+              "problem_solving": { "type": "number" },
+              "communication": { "type": "number" },
+              "leadership": { "type": "number" },
+              "cultural_alignment": { "type": "number" },
+              "domain_expertise": { "type": "number" }
+            },
+            "required": ["technical", "problem_solving", "communication", "leadership", "cultural_alignment", "domain_expertise"],
+            "additionalProperties": false
+          },
+          "overall_score": { "type": "number" },
+          "key_insights": { "type": "array", "items": { "type": "string" } },
+          "red_flags": { "type": "array", "items": { "type": "string" } },
+          "recommendation": { "type": "string" },
+          "executive_summary": { "type": "string" },
+          "follow_up_questions": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["competency_scores", "overall_score", "key_insights", "red_flags", "recommendation", "executive_summary", "follow_up_questions"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

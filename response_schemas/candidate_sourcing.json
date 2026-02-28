@@ -1,0 +1,42 @@
+{
+  "agent_name": "Candidate Sourcing Agent",
+  "agent_id": "69a20dc5a88179f302efa09a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "CandidateSourcingResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "candidates": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "name": { "type": "string" },
+                "current_title": { "type": "string" },
+                "current_company": { "type": "string" },
+                "location": { "type": "string" },
+                "years_experience": { "type": "number" },
+                "key_skills": { "type": "array", "items": { "type": "string" } },
+                "profile_summary": { "type": "string" },
+                "relevance_score": { "type": "number" },
+                "job_seeker_status": { "type": "string" }
+              },
+              "required": ["name", "current_title", "current_company", "location", "years_experience", "key_skills", "profile_summary", "relevance_score", "job_seeker_status"],
+              "additionalProperties": false
+            }
+          },
+          "total_found": { "type": "number" },
+          "search_summary": { "type": "string" }
+        },
+        "required": ["candidates", "total_found", "search_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

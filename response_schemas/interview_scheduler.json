@@ -1,0 +1,40 @@
+{
+  "agent_name": "Interview Scheduler Agent",
+  "agent_id": "69a20df5af40701c5b151fe0",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "InterviewSchedulerResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "scheduled_interviews": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "candidate_name": { "type": "string" },
+                "interview_date": { "type": "string" },
+                "interview_time": { "type": "string" },
+                "duration_minutes": { "type": "number" },
+                "interviewers": { "type": "array", "items": { "type": "string" } },
+                "calendar_event_created": { "type": "boolean" },
+                "confirmation_email_sent": { "type": "boolean" }
+              },
+              "required": ["candidate_name", "interview_date", "interview_time", "duration_minutes", "interviewers", "calendar_event_created", "confirmation_email_sent"],
+              "additionalProperties": false
+            }
+          },
+          "scheduling_summary": { "type": "string" },
+          "conflicts_found": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["scheduled_interviews", "scheduling_summary", "conflicts_found"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

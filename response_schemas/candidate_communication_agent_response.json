@@ -1,0 +1,26 @@
+{
+  "agent_name": "Candidate Communication Agent",
+  "agent_id": "69a20df6da0231e7be200e21",
+  "description": "Drafts and sends personalized candidate communications including status updates, rejection emails, next-step notifications, and offer letters via Gmail",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "email_sent": "boolean",
+    "communication_type": "string",
+    "recipient_email": "string",
+    "recipient_name": "string",
+    "subject": "string",
+    "email_body": "string",
+    "status": "string"
+  },
+  "example_response": {
+    "email_sent": false,
+    "communication_type": "sample string",
+    "recipient_email": "sample string",
+    "recipient_name": "sample string",
+    "subject": "sample string",
+    "email_body": "sample string",
+    "status": "sample string"
+  }
+}

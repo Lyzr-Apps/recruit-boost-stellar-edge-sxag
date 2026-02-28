@@ -1,0 +1,60 @@
+{
+  "agent_name": "Candidate Evaluation Agent",
+  "agent_id": "69a20dc502d3f91219b9b3e6",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "CandidateEvaluationResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "mode": { "type": "string" },
+          "questions": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "question": { "type": "string" },
+                "category": { "type": "string" },
+                "weight": { "type": "number" }
+              },
+              "required": ["question", "category", "weight"],
+              "additionalProperties": false
+            }
+          },
+          "evaluation": {
+            "type": "object",
+            "properties": {
+              "overall_score": { "type": "number" },
+              "strengths": { "type": "array", "items": { "type": "string" } },
+              "concerns": { "type": "array", "items": { "type": "string" } },
+              "recommendation": { "type": "string" },
+              "summary": { "type": "string" },
+              "question_scores": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "question": { "type": "string" },
+                    "score": { "type": "number" },
+                    "feedback": { "type": "string" }
+                  },
+                  "required": ["question", "score", "feedback"],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": ["overall_score", "strengths", "concerns", "recommendation", "summary", "question_scores"],
+            "additionalProperties": false
+          }
+        },
+        "required": ["mode", "questions", "evaluation"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

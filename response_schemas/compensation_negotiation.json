@@ -1,0 +1,40 @@
+{
+  "agent_name": "Compensation Negotiation Agent",
+  "agent_id": "69a20dc7a88179f302efa09c",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "CompensationResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "base_salary": {
+            "type": "object",
+            "properties": {
+              "minimum": { "type": "number" },
+              "recommended": { "type": "number" },
+              "maximum": { "type": "number" }
+            },
+            "required": ["minimum", "recommended", "maximum"],
+            "additionalProperties": false
+          },
+          "signing_bonus": { "type": "number" },
+          "annual_bonus_percent": { "type": "number" },
+          "total_compensation": { "type": "number" },
+          "market_percentile": { "type": "number" },
+          "benefits_highlights": { "type": "array", "items": { "type": "string" } },
+          "negotiation_talking_points": { "type": "array", "items": { "type": "string" } },
+          "negotiation_levers": { "type": "array", "items": { "type": "string" } },
+          "market_comparison": { "type": "string" },
+          "offer_summary": { "type": "string" }
+        },
+        "required": ["base_salary", "signing_bonus", "annual_bonus_percent", "total_compensation", "market_percentile", "benefits_highlights", "negotiation_talking_points", "negotiation_levers", "market_comparison", "offer_summary"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
